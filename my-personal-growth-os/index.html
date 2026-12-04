@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0b1020">
+
+    <title>My Personal Growth OS</title>
+
+    <link rel="stylesheet" href="./style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <!-- Authentication -->
+    <div id="authScreen" class="auth-screen">
+        <div class="auth-card">
+            <h1>✦ Growth OS</h1>
+            <p>Your personal growth journey starts here.</p>
+
+            <div id="authMessage"></div>
+
+            <form id="authForm">
+                <label>Email Address</label>
+                <input id="email" type="email" required placeholder="Enter your email">
+
+                <label>Password</label>
+                <input id="password" type="password" required minlength="8" placeholder="Enter your password">
+
+                <button id="authSubmit" type="submit">Login</button>
+            </form>
+
+            <button id="showRegister" type="button">Create Account</button>
+            <button id="forgotPassword" type="button">Forgot Password?</button>
+        </div>
+    </div>
+
+    <!-- Main Application -->
+    <div id="app" class="app hidden">
+
+        <aside class="sidebar">
+
+            <h2>✦ GROWTH OS</h2>
+
+            <nav id="navigation">
+                <button data-page="dashboard">Dashboard</button>
+                <button data-page="profile">My Profile</button>
+                <button data-page="career">Career Tracker</button>
+                <button data-page="discipline">Discipline Tracker</button>
+                <button data-page="learning">Learning Tracker</button>
+                <button data-page="mindset">Mindset Tracker</button>
+                <button data-page="financial">Financial Tracker</button>
+                <button data-page="reports">Reports</button>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <p id="userEmail"></p>
+                <button id="logout">Logout</button>
+            </div>
+
+        </aside>
+
+        <main class="main">
+
+            <header class="topbar">
+                <h1 id="pageTitle">Dashboard</h1>
+                <div class="user-avatar">G</div>
+            </header>
+
+            <section id="pageContent">
+                <p>Welcome to your personal growth journey!</p>
+            </section>
+
+        </main>
+
+    </div>
+
+    <div id="toast" class="toast"></div>
+
+    <script type="module" src="./app.js"></script>
+
+</body>
+</html>
